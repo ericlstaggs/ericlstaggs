@@ -59,6 +59,6 @@ I once debugged a complex training script while sitting in a tent during a thund
 
 -----
 
-\<p align="center"\>
+
 \<img src="[https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer](https://www.google.com/search?q=https://capsule-render.vercel.app/api%3Ftype%3Dwaving%26color%3Dgradient%26height%3D100%26section%3Dfooter)" /\>
-\</p\>
+
