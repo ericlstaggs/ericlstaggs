@@ -32,9 +32,10 @@ I’m a builder and explorer who lives at the intersection of **cutting-edge int
 
 | Category | Tools & Technologies |
 | :--- | :--- |
-| **AI / ML** | Python, PyTorch, TensorFlow, Hugging Face, OpenCV |
-| **Data** | Pandas, NumPy, SQL, Pinecone |
-| **Development** | Git, Docker, AWS, FastAPI |
+| **AI / ML** | Python, C++, Java |
+| **Data** | Pandas, NumPy, MatPlot, SKLearn, Seaborn |
+| **Web Development** | Java Script, React, JSON, BootStrap |
+| **Development** | Git |
 
 -----
 
@@ -46,10 +47,10 @@ I’m a builder and explorer who lives at the intersection of **cutting-edge int
 
 > "The goal is to automate the boring stuff so we have more time to catch the morning swell."
 
-  * 🔭 **Working on:** [Project Name or "SaaS for Surfers"]
+  * 🔭 **Working on:** [Project Name:"]
   * 🌱 **Learning:** Advanced Reinforcement Learning and Free-diving
   * 💬 **Ask me about:** AI ethics, the best surf spots, or how to build a RAG pipeline
-  * 📫 **Reach me at:** [Your Email/LinkedIn/Twitter]
+  * 📫 **Reach me at:** []
 
 -----
 
